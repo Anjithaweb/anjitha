@@ -1,0 +1,48 @@
+.sec1{
+  background-image: url(pic.jpg);
+  height: 500px;
+  background-size: cover;
+  color: rgb(25, 27, 27);
+  padding: 5%;
+
+
+}
+.sec2{
+    background-color: antiquewhite;
+    height: 300px;
+    width: 100;
+    padding: 5%;
+}
+.sec3{
+    background-color: rgb(235, 231, 231);
+    height: 600px;
+    width: 100;
+    text-align: center;
+}
+.sec4{
+    background-color: rgb(76, 128, 173);
+    height: 300px;
+    width: 100;
+    color: white;
+    text-align: center;
+    padding: 5%
+
+    
+}
+.sec5{
+    background-color: antiquewhite;
+    height: 350px;
+    width: 100;
+    text-align: center;
+    padding: 5%;
+
+}
+.sec6{
+    background-color: black;
+    height: 200px;
+    width: 100;
+    text-align: center;
+    padding: 4%;
+    color: white;
+
+}
